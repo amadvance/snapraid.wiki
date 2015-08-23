@@ -9,5 +9,4 @@ The content of this Wiki is contributed by SnapRAID users, and you are also enco
 # User Contributed
 
  * [[FAQ]]
- * [FAQ](https://github.com/amadvance/snapraid/wiki/FAQ)
- * [Troubleshooting](https://github.com/amadvance/snapraid/wiki/Troubleshooting)
+ * [[Troubleshooting]]

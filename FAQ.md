@@ -1,7 +1,7 @@
 # SnapRAID FAQ
 
- * [What's SnapRAID?](FAQ#whats) 
- * [How much does it cost?](FAQ#cost) 
+ * [What's SnapRAID?](FAQ#whats-snapraid) 
+ * [How much does it cost?](FAQ#how-much-does-it-cost) 
 
 ## What's SnapRAID?
 

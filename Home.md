@@ -9,5 +9,5 @@ The content of this Wiki is contributed by SnapRAID users, and you are also enco
 
 # Official Documentation
 
- * [Manual](https://www.snapraid.it/manual.html)
- * [FAQ](https://www.snapraid.it/faq.html)
+ * [Manual](http://www.snapraid.it/manual.html)
+ * [FAQ](http://www.snapraid.it/faq.html)

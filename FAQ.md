@@ -10,3 +10,7 @@ SnapRAID is an application able to make a partial backup of your disk array. If 
 ## How much does it cost?
 
 Nothing. It's a FreeSoftware application released with the GPLv3 license.
+
+## What are my options to pool multiple drives together while using SnapRAID?
+
+[Pooling Options and design layouts](pooling)

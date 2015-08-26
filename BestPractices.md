@@ -22,3 +22,7 @@ In Linux the best filesystem for the parity is EXT3/4. It's robust and well docu
 First, you are unlucky. Second, if you pirated it, you'll probably get better copies the second time around. Really, how long have you had those files. They must be hard subbed at 480i or even VHS where you have ghosting of some Ranma 1/2 episodes in the back of Iria that was ripped from the Sci-Fi channel anime hour.
 
 Now for the reason this question is here. RAID IS NOT BACKUP!!! If your priceless pictures of your enemy getting viciously mulled by a bear are that importation to you, you'll have a backup. Also, sicking a bear on your enemy is probably illegal and it's for the best that the drive scrapped itself in a fit of self destiny.
+
+**Why is this Wiki so damn empty?**
+
+Because there isn't a link on the main site. Please add a link.

@@ -7,7 +7,4 @@
 
  * [[FAQ]]
  * [[BestPractices]]
- * [[Troubleshooting]]
- * [[BestOfTheForum]]
- * [[Resources]]
  * [[Pooling]]

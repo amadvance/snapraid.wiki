@@ -4,6 +4,3 @@ The content of this Wiki is contributed by SnapRAID users, and you are also enco
 
  * [[FAQ]]
  * [[BestPractices]]
- * [[Troubleshooting]]
- * [[BestOfTheForum]]
- * [[Resources]]
